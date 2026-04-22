@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="main.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+</body>
+    <header id="header" class="header">
+        <div class="container">
+            <img src="./img/logo.png" alt="logo" class="logo" />
+            <div class="wrapper">
+                <div class="offer">
+                    <h1 class="title animate__animated animate__bounc" id="title">С помощью нас <br>
+                        вы сможете создать то, о чем</h1>
+                    <span class="title__span">желаете!</span>
+                    <p class="offer__text">Наши возможности + опыт позволят Вам
+                        достичь огромного успеха. Мы верим в вас! И знаем это на
+                        все 100%. Вас не остановить!</p>
+                    <a href="#" class="btn">Узнать больше...</a>
+                </div>
+                <img src="./img/header-img.png" alt="picture" class="desktop" />
+            </div>
+        </div>
+    </header>
+
+    <!-- Секция: Что Вам необходимо? (3 блока) -->
+    <section class="what-you-need" id="what-you-need">
+        <div class="container">
+            <h2 class="section-title">Что Вам необходимо?</h2>
+            <div class="blocks">
+                <!-- Первый блок -->
+                <div class="block">
+                    <div class="block__image">
+                        <img src="./img/f3.png" alt="Первый блок">
+                    </div>
+                    <h3 class="block__title">Первый блок</h3>
+                    <p class="block__text">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </div>
+                
+                <!-- Второй блок -->
+                <div class="block">
+                    <div class="block__image">
+                        <img src="./img/f4.png" alt="Второй блок">
+                    </div>
+                    <h3 class="block__title">Второй блок</h3>
+                    <p class="block__text">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </div>
+                
+                <!-- Третий блок -->
+                <div class="block">
+                    <div class="block__image">
+                        <img src="./img/f5.png" alt="Третий блок">
+                    </div>
+                    <h3 class="block__title">Третий блок</h3>
+                    <p class="block__text">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+   </div>
+
+          <!-- Новая форма -->
+<section class="order">
+    <div class="container">
+        <h2 class="section-title">Форма заказа услуги</h2>
+
+        <form id="orderForm" class="callback-form">
+
+            <div class="form-group">
+                <input type="text" id="orderName" class="form-input" placeholder="Имя" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="orderEmail" class="form-input" placeholder="Email" required>
+            </div>
+
+            <div class="form-group">
+                <input type="number" id="orderCount" class="form-input" placeholder="Количество" required>
+            </div>
+
+            <div class="form-group">
+                <input type="password" id="orderPassword" class="form-input" placeholder="Пароль" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Оформить заказ</button>
+
+        </form>
+
+        <div id="result"></div>
+    </div>
+</section>
+
+</section>
+    <!-- Секция: Форма обратного звонка -->
+    <section class="callback" id="callback">
+        <div class="container">
+            <h2 class="section-title">Форма заказа обратного звонка</h2>
+            <form action="#" class="callback-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" class="form-input" placeholder="Имя">
+                </div>
+                
+                <div class="form-group">
+                    <input type="email" id="code" name="code" class="form-input" placeholder="E-mail">
+                </div>
+                
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="Телефон">
+                </div>
+                
+                <div class="form-group">
+                    <input type="text" id="theme" name="theme" class="form-input" placeholder="Какая тема Вас интересует?">
+                </div>
+                
+                <button type="submit" class="btn-submit">Отправить вопрос!</button>
+            </form>
+        </div>
+    </section>
+    <!-- Футер -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <p>© Все на этом сайте защищено</p>
+        </div>
+    </footer>
+</body>
+
+</html>
